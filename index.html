@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="#fff8f2" name="theme-color"/>
+<title>For Patootie ♡ A Little Birthday Story</title>
+<meta content="A little universe made just for Patootie." name="description"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&amp;family=Great+Vibes&amp;display=swap" rel="stylesheet"/>
+<link href="style.css" rel="stylesheet"/>
+</head>
+<body>
+<div aria-hidden="true" class="birthday-lights"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+<div aria-hidden="true" class="party-balloons"><span class="balloon b1">🎈</span><span class="balloon b2">🎈</span><span class="balloon b3">🎈</span><span class="balloon b4">🎈</span><span class="balloon b5">🎈</span></div>
+<div aria-hidden="true" class="sky">
+<div class="stars"></div>
+<div class="stars stars-two"></div>
+<div class="glow glow-one"></div>
+<div class="glow glow-two"></div>
+</div>
+<header class="topbar">
+<a class="brand" href="#home">♡ <span>a little story for you</span></a>
+<div class="topbar-controls"><button aria-pressed="false" class="birthday-music-toggle" id="birthdayMusicToggle" type="button">🎂 <span>Birthday music</span></button></div>
+
+
+<audio id="birthdaySong" preload="auto" loop playsinline>
+  <source src="assets/happy-birthday.mp3" type="audio/mpeg">
+</audio>
+</header>
+<div aria-hidden="true" class="story-progress"><span id="storyProgressFill"></span></div>
+<main class="story-main">
+<!-- WELCOME SCREEN -->
+<div aria-hidden="false" class="story-page active" data-story-page="1">
+<section class="hero section" id="home">
+<div class="eyebrow"><span class="pulse-dot"></span> A SECRET PLACE ON THE INTERNET</div>
+<div aria-label="Birthday cake with candles" class="birthday-cake"><div class="cake-candles"><b>✦</b><b>✦</b><b>✦</b></div><div class="cake-top"></div><div class="cake-middle"></div><div class="cake-bottom"></div><div class="cake-plate"></div><span class="cake-sprinkle">♡   ✨   ♡</span></div>
+<div class="birthday-ribbon">HAPPY BIRTHDAY, PATootie! ✨</div>
+<p class="tiny-overline">FINALLY, AAPKA BIRTHDAY AA HI GAYA!</p>
+<h1>Heyyyy, birthday boy!<span class="sparkle">✦</span></h1>
+<p class="hero-sub">
+        Welcome to your <em>Little Tiny Universe, Mr. Patootie!</em><br/>
+        Ye little world specially aapke liye banayi hai, filled with lots of love, cute surprises and a whole lot of US. ❤️
+      </p>
+<button class="primary-btn" id="enterBtn">Enter your little universe ↓</button>
+<p class="scroll-note">A LITTLE UNIVERSE MADE JUST FOR YOU ♡</p>
+<div class="orbit orbit-a"></div>
+<div class="orbit orbit-b"></div>
+</section>
+<section class="reveal merged-section section intro" id="note">
+<div class="section-kicker">01 / BEFORE YOU EXPLORE</div>
+<div class="letter-card">
+<div class="letter-top"><span>✧ A NOTE FOR YOU</span><span>OPEN WITH YOUR HEART</span></div>
+<h2>Before anything else...</h2>
+<p class="letter-copy">
+          Pata hai, aap meri life ke woh person hain jisko kabhi kabhi bahut saara pyaar karne ka mann karta hai aur kabhi kabhi daantne ka. 😂
+        </p>
+<p class="letter-copy">
+          Your silly talks, random calls, unexpected smiles and those little moments… honestly, they mean more to me than you can imagine.
+        </p>
+<p class="letter-copy">
+          Kabhi aap bahut cute lagte hain, kabhi irritating, aur kabhi dono ek saath! But no matter what, you have your own special place in my heart.
+        </p>
+<p class="letter-copy">
+          And trust me, I wouldn't trade our little madness for anything. ❤️
+        </p>
+<div class="signature">With all my love, <span>♡</span></div>
+</div>
+</section><div aria-label="Page navigation" class="story-page-footer">
+<span class="page-counter">PAGE 01 <i>/</i> 04</span>
+<div class="page-nav-actions"><button class="page-nav-btn page-next" data-page-next="" type="button">Next <span>→</span></button></div>
+</div>
+</div>
+<!-- INTRODUCTION -->
+
+<!-- MEMORY JOURNAL -->
+<div aria-hidden="true" class="story-page" data-story-page="2">
+<section class="section reveal" id="memories">
+<div class="section-kicker">02 / OUR LITTLE TIME CAPSULE</div>
+<div class="section-heading">
+<h2>Little moments,<br/><em>big feelings.</em></h2>
+<p>Some moments are too special to be forgotten. Here are a few that will always be close to my heart.</p>
+</div>
+<div class="memory-grid" id="memoryGrid">
+<button class="memory-card memory-featured" data-memory="0">
+<div class="memory-image placeholder-image"><span>✧</span><small>ADD YOUR PHOTO</small></div>
+<div class="memory-caption"><span>THE MOMENT</span><strong>One of My Favourite Moments</strong></div>
+</button>
+<button class="memory-card" data-memory="1">
+<div class="memory-image placeholder-image alt"><span>♡</span><small>ADD YOUR PHOTO</small></div>
+<div class="memory-caption"><span>THE LITTLE THING</span><strong>A Little Happiness</strong></div>
+</button>
+<button class="memory-card" data-memory="2">
+<div class="memory-image placeholder-image alt-two"><span>✦</span><small>ADD YOUR PHOTO</small></div>
+<div class="memory-caption"><span>THE FEELING</span><strong>My Kind of Crazy</strong></div>
+</button>
+</div>
+<p class="hint">Tap a memory to read the little note behind it. ♡</p>
+</section>
+<section class="reveal merged-section section" id="thingsilove">
+<div class="section-kicker">03 / THINGS I DON'T ALWAYS SAY</div>
+<div class="section-heading centered">
+<h2>Things I love<br/><em>about you.</em></h2>
+<p>Okay, let's talk about my favourite human! 🤭</p>
+</div>
+<div class="letter-card">
+<p class="letter-copy">Your smile, which can instantly make my day better.</p>
+<p class="letter-copy">Aapki random baatein, even when they make absolutely no sense.</p>
+<p class="letter-copy">Your hugs, jinmein honestly thoda aur time rukne ka mann karta hai.</p>
+<p class="letter-copy">Aapka mujhe tease karna, although revenge is still pending. 😂</p>
+<p class="letter-copy">And most importantly, the way you are. Simply my favourite!</p>
+<p class="letter-copy">Honestly, I could write a hundred things here, but the list would still be incomplete.</p>
+<div class="signature">You're my favourite kind of person. <span>♡</span></div>
+</div>
+</section><div aria-label="Page navigation" class="story-page-footer">
+<span class="page-counter">PAGE 02 <i>/</i> 04</span>
+<div class="page-nav-actions"><button class="page-nav-btn page-back" data-page-back="" type="button">← Back</button><button class="page-nav-btn page-next" data-page-next="" type="button">Next <span>→</span></button></div>
+</div>
+</div>
+<!-- THINGS I LOVE -->
+
+<!-- SECRET CONFESSION -->
+<div aria-hidden="true" class="story-page" data-story-page="3">
+<section class="section reveal" id="confession">
+<div class="section-kicker">04 / A LITTLE SECRET</div>
+<div class="section-heading centered">
+<h2>Okay, I have<br/><em>a confession...</em></h2>
+</div>
+<div class="letter-card">
+<p class="letter-copy">
+          Aapka message dekhkar smile aa jaana, aapki call ka wait karna aur randomly aapki yaad aa jaana… ab ye sab meri daily routine ban chuki hai.
+        </p>
+<p class="letter-copy">
+          And can we talk about how handsome you look sometimes?
+        </p>
+<p class="letter-copy">
+          Matlab seriously, thoda control rakhiye! Har baar aape pyaar aa jaata hai. 😂
+        </p>
+<p class="letter-copy">
+          I don't know how you do it, but somehow you manage to make my ordinary days feel a little more special.
+        </p>
+<div class="signature">I secretly love being your favourite notification. <span>♡</span></div>
+</div>
+</section>
+<section class="reveal merged-section section" id="words">
+<div class="section-kicker">05 / LITTLE WORDS FOR YOUR HEART</div>
+<div class="section-heading centered">
+<h2>A few words<br/><em>for your heart.</em></h2>
+<p>Pick a star. It has something to tell you.</p>
+</div>
+<div aria-label="Choose a star to reveal a message" class="constellation">
+<button class="star-choice star-one" data-message="You make ordinary days feel a little more special. Aapko shayad iska ehsaas na ho, but your presence makes me smile.">✦<span>01</span></button>
+<button class="star-choice star-two" data-message="I am proud of the person you are and excited for everything you're becoming. Aap bas apne dreams ke peeche chalte rahiye. I'm cheering for you!">✧<span>02</span></button>
+<button class="star-choice star-three" data-message="Even on the days when you don't feel your best, you are still someone worth celebrating. Aur mere liye toh aap hamesha special rahenge.">✦<span>03</span></button>
+<button class="star-choice star-four" data-message="If life ever gets too loud, I hope you remember there is someone wishing you peace, happiness and all the soft things. That someone is me. ♡">✧<span>04</span></button>
+<div class="constellation-line line-one"></div>
+<div class="constellation-line line-two"></div>
+<div class="constellation-line line-three"></div>
+</div>
+<div class="message-reveal" id="messageReveal"><span>✧ PICK A STAR TO REVEAL YOUR SECRET MESSAGE ✧</span></div>
+</section>
+<section class="reveal merged-section section" id="openwhen">
+<div class="section-kicker">06 / FOR THE DAYS AHEAD</div>
+<div class="section-heading centered">
+<h2>Open when…<br/><em>you need a little love.</em></h2>
+<p>Choose the envelope that feels like today.</p>
+</div>
+<div class="envelope-grid">
+<button class="envelope" data-letter="miss"><span class="envelope-icon">✉</span><strong>You miss me</strong><small>OPEN THIS NOTE</small></button>
+<button class="envelope" data-letter="low"><span class="envelope-icon">✉</span><strong>You're having a hard day</strong><small>OPEN THIS NOTE</small></button>
+<button class="envelope" data-letter="smile"><span class="envelope-icon">✉</span><strong>You need a smile</strong><small>OPEN THIS NOTE</small></button>
+</div>
+</section>
+<div aria-label="Page navigation" class="story-page-footer">
+<span class="page-counter">PAGE 03 <i>/</i> 04</span>
+<div class="page-nav-actions"><button class="page-nav-btn page-back" data-page-back="" type="button">← Back</button><button class="page-nav-btn page-next" data-page-next="" type="button">Next <span>→</span></button></div>
+</div>
+</div>
+<!-- STAR MESSAGES -->
+
+
+
+<!-- BIRTHDAY VOUCHER -->
+<div aria-hidden="true" class="story-page" data-story-page="4">
+<section class="section reveal" id="voucher">
+<div class="section-kicker">07 / A LITTLE BIRTHDAY GIFT</div>
+<div class="section-heading centered">
+<h2>Your birthday<br/><em>cuddle voucher.</em></h2>
+</div>
+<div class="letter-card">
+<div class="letter-top"><span>✧ ONE SPECIAL VOUCHER</span><span>MADE WITH LOVE</span></div>
+<h2>Unlimited Hugs &amp; Kisses 💋</h2>
+<p class="letter-copy">For my birthday boy, redeemable anytime, anywhere, with unlimited cuddles and no expiry date!</p>
+<p class="letter-copy">Terms &amp; Conditions: Aapko extra hugs maangne ki permission hai. 😂</p>
+<div class="signature">Lots of love, always. <span>♡</span></div>
+</div>
+</section>
+<section class="birthday-finale reveal merged-section section" id="finale">
+<div class="finale-stars">✦　✧　✦</div>
+<div class="section-kicker">08 / AND FINALLY…</div>
+<h2>Happy Birthday,<br/><em>my Patootie.</em></h2>
+<p>
+        I hope this new year of your life brings you endless happiness, success, peace and everything your heart wishes for.
+        Aap apne saare dreams achieve karein, life mein bahut aage badhein aur hamesha khush rahein.
+      </p>
+<p>
+        I hope you never stop smiling, never doubt your worth and always remember how special you are.
+      </p>
+<p class="final-line">
+        You deserve all the beautiful things coming your way. <span>♡</span>
+</p>
+<button class="primary-btn" id="surpriseBtn">One last little surprise <span>✦</span></button>
+<div class="footer-note">MADE FOR YOU · WITH LOVE, ALWAYS</div>
+</section><div aria-label="Page navigation" class="story-page-footer">
+<span class="page-counter">PAGE 04 <i>/</i> 04</span>
+<div class="page-nav-actions"><button class="page-nav-btn page-back" data-page-back="" type="button">← Back</button><button class="page-nav-btn page-next" data-page-next="" type="button">Replay from beginning ↻</button></div>
+</div>
+</div>
+<!-- BIRTHDAY FINALE -->
+
+</main>
+<footer>✦ a little universe, made just for Patootie ✦<small class="audio-credit">Birthday song: “Happy Birthday, One Child Singing” by beautifuldaymonster1968 · CC0 · <a href="https://freesound.org/people/beautifuldaymonster1968/sounds/770323/" target="_blank" rel="noopener">song source</a></small></footer>
+<!-- POPUP -->
+<div aria-hidden="true" class="modal" id="modal">
+<div class="modal-backdrop" data-close=""></div>
+<div aria-labelledby="modalTitle" aria-modal="true" class="modal-panel" role="dialog">
+<button aria-label="Close" class="modal-close" data-close="">×</button>
+<div class="modal-symbol">✧</div>
+<p class="modal-kicker" id="modalKicker">A LITTLE NOTE</p>
+<h3 id="modalTitle">For you</h3>
+<img alt="" class="modal-memory-image" id="modalMemoryImage" hidden/>
+<p id="modalBody"></p>
+<button class="primary-btn small-btn" data-close="" id="modalActionBtn">Keep this close ♡</button>
+</div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>

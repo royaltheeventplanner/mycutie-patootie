@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Make Patootie's QR Code</title>
+<style>
+body{margin:0;min-height:100vh;background:#fff8f2;color:#654653;font-family:Arial,sans-serif;display:grid;place-items:center;padding:20px;box-sizing:border-box}
+main{width:min(100%,520px);text-align:center;background:#fffdf9;border:1px solid #e8c7cf;border-radius:20px;padding:30px;box-sizing:border-box}
+h1{font-family:Georgia,serif;font-weight:normal;font-size:34px}p{color:#987b82;line-height:1.6}
+input{width:100%;box-sizing:border-box;padding:14px;border-radius:10px;border:1px solid #d9a9b5;background:#fff8f2;color:#654653;margin:12px 0}
+button{padding:13px 20px;border:1px solid #d9c59b;border-radius:30px;background:#d98da1;color:#654653;cursor:pointer}
+#qr{margin:24px auto;background:#654653;padding:14px;width:max-content;border-radius:12px;min-height:0}
+#qr img{display:block}small{display:block;color:#9aa6c2;margin-top:18px}
+</style></head><body><main>
+<h1>Make Patootie's QR ✦</h1>
+<p>First publish your website on GitHub Pages. Paste its live link below to create the QR code that opens his surprise.</p>
+<input id="siteUrl" type="url" placeholder="https://yourusername.github.io/birthday-site/" />
+<button id="make">Generate QR code</button><div id="qr"></div>
+<button id="download" hidden>Download QR as PNG</button>
+<small>Tip: QR codes only work after the website has a public live URL.</small>
+</main>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script>
+let qr;
+document.getElementById('make').onclick=()=>{
+ const url=document.getElementById('siteUrl').value.trim();
+ if(!/^https:\/\/.+/i.test(url)){alert('Paste your full https:// website link first.');return;}
+ const box=document.getElementById('qr');box.innerHTML='';
+ qr=new QRCode(box,{text:url,width:240,height:240,colorDark:'#fff8f2',colorLight:'#ffffff',correctLevel:QRCode.CorrectLevel.H});
+ document.getElementById('download').hidden=false;
+};
+document.getElementById('download').onclick=()=>{
+ const img=document.querySelector('#qr img');
+ const canvas=document.querySelector('#qr canvas');
+ const src=img?img.src:(canvas?canvas.toDataURL('image/png'):null);
+ if(!src)return;
+ const a=document.createElement('a');a.href=src;a.download='patootie-birthday-qr.png';a.click();
+};
+</script></body></html>
